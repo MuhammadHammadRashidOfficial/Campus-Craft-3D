@@ -172,7 +172,7 @@ The current version focuses on establishing the campus environment, modular proj
 
 **Muhammad Hammad Rashid**
 
-- GitHub: [@HammadRashid1997](https://github.com/HammadRashid1997)
+- GitHub: [@MuhammadHammadRashidOfficial](https://github.com/MuhammadHammadRashidOfficial)
 
 ---
 
