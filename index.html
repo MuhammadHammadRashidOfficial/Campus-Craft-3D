@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAST Lahore | 3D Campus Explorer</title>
+</head>
+
+<body>
+
+  <div id="campus-compass">
+    <div class="compass-label north">N</div>
+    <div class="compass-label east">E</div>
+    <div class="compass-label south">S</div>
+    <div class="compass-label west">W</div>
+
+    <div class="compass-inner">
+      <div class="compass-needle"></div>
+      <div class="compass-center"></div>
+    </div>
+  </div>
+
+  <div id="campus-legend">
+    <button id="legend-toggle">
+      <span>Campus Legend</span>
+      <span id="legend-arrow">▼</span>
+    </button>
+
+    <div id="legend-content">
+      <div class="legend-item">
+        <span class="legend-color academic"></span>
+        <span>Academic Buildings</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color library"></span>
+        <span>Library</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color cafe"></span>
+        <span>University Cafe</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color gardens"></span>
+        <span>Gardens & Trees</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color pathways"></span>
+        <span>Pedestrian Paths</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color gates"></span>
+        <span>Campus Gates</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color courtyard"></span>
+        <span>Central Courtyard</span>
+      </div>
+
+      <div class="legend-item">
+        <span class="legend-color sports"></span>
+        <span>Sports Court</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="app"></div>
+
+  <div id="info-panel">
+    <h2 id="building-name">Campus Explorer</h2>
+    <p id="building-description">
+      Select a building to explore its details.
+    </p>
+    <p id="building-floors"></p>
+  </div>
+  <button id="walk-button">Enter Walk Mode</button>
+
+  <div id="walk-instructions">
+    <h3>Campus Walk Mode</h3>
+    <p>W A S D — Move around</p>
+    <p>Mouse — Look around</p>
+    <p>ESC — Exit Walk Mode</p>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
