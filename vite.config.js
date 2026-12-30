@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Campus-Craft-3D/',,
+  base: '/Campus-Craft-3D/',
 
   devtools: {
     apply: 'serve',
