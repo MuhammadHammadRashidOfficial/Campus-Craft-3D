@@ -8,6 +8,8 @@
   An Interactive 3D University Campus Explorer
 </p> -->
 
+https://muhammadhammadrashidofficial.github.io/Campus-Craft-3D/
+
 # CampusVerse 3D
 
 An interactive 3D university campus explorer built with **Three.js**, featuring architectural buildings, landscaped gardens, pedestrian pathways, interactive campus gates, and immersive first-person navigation.
